@@ -1,1 +1,1 @@
-# fdp-app-companyfacts-dbt
+# fdp-dbt-models
